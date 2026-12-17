@@ -1,0 +1,11 @@
+# Raw ERA5 files and cfgrib index files (large, see README)
+*.grib
+*.idx
+
+# Intermediate file created by 01_preprocessing.ipynb
+rzeszow_data.csv
+
+.ipynb_checkpoints/
+__pycache__/
+.cdsapirc
+.venv/
